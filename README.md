@@ -74,10 +74,5 @@ Power BI dashboard provides:
 - Canada shows the lowest contribution, indicating limited market presence  
 - A small number of products (mainly smartphones and office equipment) dominate total sales, highlighting product concentration  
 
-
-# Screenshots:-
-
-
-
 # Author:-
 Prajakta Suryawanshi
